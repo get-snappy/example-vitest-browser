@@ -1,0 +1,29 @@
+{
+  "name": "snappy-example-vitest-browser",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "snappy": "get-snappy snapshot-run",
+    "snappy:dry-run": "get-snappy snapshot-run --dry-run --check-flaky --out .snappy-dry-run"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@get-snappy/cli": "^0.9.1",
+    "@get-snappy/vitest": "^0.1.1",
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@vitest/browser": "^3.1.0",
+    "playwright": "1.65.2",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0",
+    "vitest-browser-react": "^0.2.0"
+  }
+}

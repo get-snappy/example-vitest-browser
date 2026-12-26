@@ -1,0 +1,3 @@
+test_command: "npx vitest run"
+browsers:
+  - "chrome"

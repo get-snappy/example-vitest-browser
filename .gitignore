@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.snappy-dry-run/
+get-snappy.log
